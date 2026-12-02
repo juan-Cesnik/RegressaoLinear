@@ -1,0 +1,7 @@
+pyproj
+shapely
+fiona
+geopandas
+pyarrow
+streamlit
+joblib
